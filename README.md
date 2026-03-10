@@ -6,7 +6,7 @@ Use voice input for text, use the controller for everything else — mouse, scro
 
 ## Why
 
-Vibe coding flips the input ratio: instead of 90% typing / 10% navigation, you're mostly reading, scrolling, approving, and switching windows. A game controller is already optimized for exactly this — directional control + discrete actions. Pair it with voice-to-text (e.g. [Wispr Flow](https://wispr.com)) and you don't need a keyboard at all.
+Vibe coding flips the input ratio: instead of 90% typing / 10% navigation, you're mostly reading, scrolling, approving, and switching windows. A game controller is already optimized for exactly this — directional control + discrete actions. Pair it with voice-to-text (e.g. [Wispr Flow](https://wisprflow.ai)) and you don't need a keyboard at all.
 
 ## Setup
 
